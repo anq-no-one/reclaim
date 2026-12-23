@@ -8,8 +8,8 @@ The script tests, builds a universal binary, signs it with Developer ID, puts it
 
 | File | Use |
 |---|---|
-| `reclaim.dmg` | The stable download link: `releases/latest/download/reclaim.dmg` |
-| `reclaim-0.1.0.dmg` | The file that `reclaim update` installs |
+| `reclaim.dmg` | The stable download link: `releases/latest/download/reclaim.dmg`. `reclaim update` installs it from the latest tag |
+| `reclaim-0.1.0.dmg` | The same image under its version |
 
 `reclaim update` reads the latest release, and installs the binary only if it is signed by team `R3XFQ7K885` with a Developer ID certificate and the identifier `com.andrii.reclaim`.
 
