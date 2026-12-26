@@ -64,6 +64,8 @@ go test ./...
 go build .
 ```
 
+`git config core.hooksPath .githooks` runs the checks before each push. There is no hosted CI.
+
 Releases: [docs/release.md](docs/release.md).
 
 ## License
